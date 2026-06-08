@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    display: flex;
+    background-image: url("img/tonymoney.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 460px;
+}
+.cabecalho h1{
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 6px (0, 0,0,0.1);
+}
